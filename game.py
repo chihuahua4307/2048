@@ -13,7 +13,7 @@ from logic import *
 
 # set up pygame for main gameplay
 pygame.init()
-c = json.load(open("2048-pygame-master/constants.json", "r"))
+c = json.load(open("constants.json", "r"))
 screen = pygame.display.set_mode(
     (c["size"], c["size"]))
 my_font = pygame.font.SysFont(c["font"], c["font_size"], bold=True)

@@ -121,7 +121,7 @@ def showMenu():
         screen.fill(BLACK)
 
         screen.blit(pygame.transform.scale(
-            pygame.image.load("2048-pygame-master/images/icon.ico"), (200, 200)), (155, 50))
+            pygame.image.load("images/icon.ico"), (200, 200)), (155, 50))
 
         font = pygame.font.SysFont(c["font"], 15, bold=True)
 
@@ -272,7 +272,7 @@ def showMenu():
 
 if __name__ == "__main__":
     # load json data
-    c = json.load(open("2048-pygame-master/constants.json", "r"))
+    c = json.load(open("constants.json", "r"))
 
     # set up pygame
     pygame.init()
@@ -283,7 +283,7 @@ if __name__ == "__main__":
 
     # display game icon in window
     icon = pygame.transform.scale(
-        pygame.image.load("2048-pygame-master/images/icon.ico"), (32, 32))
+        pygame.image.load("images/icon.ico"), (32, 32))
     pygame.display.set_icon(icon)
 
     # set font according to json data specifications
